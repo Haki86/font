@@ -1,0 +1,21 @@
+.family{
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+font-style: normal;
+color: blueviolet;
+text-align: center;
+}
+.style{
+font-style: italic;
+color: firebrick;
+}
+.weight{
+font-weight: bold;
+   font-style: oblique; 
+   color: chartreuse;
+}
+.bg{
+    background-image: url(./bheem\ image.webp);
+height: 300px;
+width: 200px;
+
+}
